@@ -72,6 +72,4 @@ The application features Toast notifications, a multiple-choice quiz with Snackb
 
 This project was developed to strengthen my understanding of Android application development, particularly in designing interactive interfaces and implementing user-driven functionalities.
 
----
 
-**Developed as part of my Android Development Learning Journey.**
