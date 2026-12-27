@@ -1,82 +1,72 @@
 # Interactive-Messages-Functionalities-created-in-Android-Studio
 # 📱 Android Interactive User Interface
 
-\<p align="center">   \<strong>An Android application demonstrating interactive UI components and event handling.\</strong> \</p>
-
-\<p align="center">   ![Android]\([https://img.shields.io/badge/Platform-Android-green?logo=android](https://img.shields.io/badge/Platform-Android-green?logo=android))   ![IDE]\([https://img.shields.io/badge/IDE-Android%20Studio-3DDC84?logo=androidstudio](https://img.shields.io/badge/IDE-Android%20Studio-3DDC84?logo=androidstudio))   ![UI]\([https://img.shields.io/badge/UI-Interactive-blue](https://img.shields.io/badge/UI-Interactive-blue)) \</p>
-
----
+![Android](https://img.shields.io/badge/Platform-Android-green?logo=android)
+![Android Studio](https://img.shields.io/badge/IDE-Android%20Studio-3DDC84?logo=androidstudio)
+![UI](https://img.shields.io/badge/UI-Interactive-blue)
 
 ## 📌 Project Overview
 
-The **Android Interactive User Interface** is a mobile application developed using Android Studio. This project demonstrates the implementation of common Android UI components and interactive functionalities.
+An Android application developed using Android Studio to demonstrate interactive user interface components and basic event handling.
 
-It allows users to explore different notification methods, answer a multiple-choice question, and control a light bulb through an interactive dialog box.
+The application features Toast notifications, a multiple-choice quiz with Snackbar feedback, and an interactive light bulb controlled through an Alert Dialog.
 
 ## ✨ Features and Functionalities
 
 ### 1. Toast Messages
-
-- Three interactive buttons: Green, Yellow, and Red.
+- Three colored buttons: Green, Yellow, and Red.
 - Displays Toast notifications when buttons are clicked.
-- Demonstrates button click listeners and user feedback.
+- Demonstrates button click events.
 
 ### 2. Snackbar Message – Multiple Choice Quiz
-
 - Displays a general knowledge question.
 - Provides multiple-choice answers using Radio Buttons.
 - Validates the selected answer.
 - Displays feedback through Snackbar notifications.
 
 ### 3. Alert Dialog Box – Light Bulb Control
-
 - Displays a light bulb image.
 - Opens an interactive Alert Dialog.
-- Provides two options: Turn On and Turn Off.
+- Provides Turn On and Turn Off options.
 - Demonstrates dialog interactions and image state changes.
 
 ---
 
 ## 🖼️ Application Screenshots
 
-The following screenshots demonstrate the application's interface and interactive features.
-
 ### 1. Application Outcome
 
-\<p align="center">
-&#x20; \<img src="outcome.png" width="250" alt="Application Outcome"/>
-\</p>
+![Application Outcome](./outcome.png)
 
 ### 2. Toast Messages
 
-\<p align="center">   \<img src="toast_message.png" width="250" alt="Toast Messages"/> \</p>
+![Toast Messages](./toast_message.png)
 
 ### 3. Snackbar Message
 
-\<p align="center">   \<img src="snackbar_message.png" width="250" alt="Snackbar Message"/> \</p>
+![Snackbar Message](./snackbar_message.png)
 
 ### 4. Alert Dialog Box
 
-\<p align="center">   \<img src="dialogbox.png" width="250" alt="Alert Dialog Box"/> \</p>
+![Alert Dialog Box](./dialogbox.png)
 
----
 
-## 🛠️ Technologies and Tools
+## 🛠️ Technologies Used
 
-- **Android Studio** – Development environment
-- **Android SDK** – Android application development
-- **XML** – User interface layout design
-- **Java/Kotlin** – Application programming language
+- Android Studio
+- Android SDK
+- XML Layout Design
+- Java/Kotlin
 
 ## 🎯 Skills Demonstrated
 
-- Android User Interface Development
+- Android UI Development
 - Event Handling
 - Button Click Listeners
 - Toast and Snackbar Notifications
 - Radio Button Implementation
 - Alert Dialog Implementation
-- Interactive UI Components
+- Interactive Application Development
 
 ## 🎓 Project Objective
 
@@ -84,6 +74,4 @@ This project was developed to strengthen my understanding of Android application
 
 ---
 
-\<p align="center">
-&#x20; \<strong>Developed as part of my Android Development Learning Journey.\</strong>
-\</p>
+**Developed as part of my Android Development Learning Journey.**
